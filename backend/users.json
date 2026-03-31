@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo_001",
+    "username": "student",
+    "passwordHash": "$2a$10$XKGd3W7pGEkc1rWGsXH4UeJq4h5Z7N8mK2LwP6oQY9bV3uT1sA0fO",
+    "password_plain": "student123",
+    "age": 20,
+    "gender": "Male",
+    "income": 80000,
+    "occupation": "Student",
+    "state": "Andhra Pradesh",
+    "category": "OBC",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "isDemo": true
+  },
+  {
+    "id": "demo_002",
+    "username": "farmer",
+    "passwordHash": "$2a$10$YLHe4X8qHFlm2sXHtYJ5VfKr5i6A8O9nL3MxQ7pRZ0cW4vU2tB1gP",
+    "password_plain": "farmer123",
+    "age": 45,
+    "gender": "Male",
+    "income": 150000,
+    "occupation": "Farmer",
+    "state": "Telangana",
+    "category": "General",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "isDemo": true
+  }
+]

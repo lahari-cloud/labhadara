@@ -1,0 +1,677 @@
+[
+  {
+    "id": 1,
+    "name": "PM Scholarship Scheme",
+    "icon": "🎓",
+    "sector": "Education",
+    "badge": "badge-edu",
+    "desc": "Provides scholarships to meritorious students for higher and technical education. Covers tuition, books and living expenses.",
+    "eligibility": {
+      "ageMin": 17,
+      "ageMax": 25,
+      "incomeMax": 600000,
+      "occupation": ["Student"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹2,500/month for boys",
+      "₹3,000/month for girls",
+      "For technical courses: up to ₹5,000/month",
+      "Renewable annually on merit"
+    ],
+    "documents": ["Aadhar Card", "Income Certificate", "12th Marksheet", "Admission Letter", "Bank Passbook"],
+    "applyLink": "https://scholarships.gov.in",
+    "state": "All States",
+    "tags": ["scholarship", "education", "student", "merit"]
+  },
+  {
+    "id": 2,
+    "name": "PM Kisan Samman Nidhi",
+    "icon": "🌾",
+    "sector": "Agriculture",
+    "badge": "badge-agri",
+    "desc": "Direct income support of ₹6,000 per year to farmer families holding cultivable land up to 2 hectares. Direct bank transfer with no middlemen.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 200000,
+      "occupation": ["Farmer"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹2,000 every 4 months",
+      "₹6,000 per year total",
+      "Direct bank transfer",
+      "No middlemen involved"
+    ],
+    "documents": ["Aadhar Card", "Land Records (7/12)", "Bank Account Passbook", "Mobile Number"],
+    "applyLink": "https://pmkisan.gov.in",
+    "state": "All States",
+    "tags": ["farmer", "kisan", "agriculture", "income", "direct benefit"]
+  },
+  {
+    "id": 3,
+    "name": "Ayushman Bharat PM-JAY",
+    "icon": "🏥",
+    "sector": "Health",
+    "badge": "badge-health",
+    "desc": "World's largest government funded health insurance providing coverage up to ₹5 lakh per family per year for secondary and tertiary care hospitalisation.",
+    "eligibility": {
+      "ageMin": 0,
+      "ageMax": 99,
+      "incomeMax": 250000,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹5 lakh health cover per family/year",
+      "Covers 1,500+ medical procedures",
+      "Cashless treatment at empanelled hospitals",
+      "Pre & post hospitalisation coverage"
+    ],
+    "documents": ["Aadhar Card", "Ration Card", "Income Certificate", "SECC Data Enrollment"],
+    "applyLink": "https://pmjay.gov.in",
+    "state": "All States",
+    "tags": ["health", "insurance", "hospital", "medical", "ayushman"]
+  },
+  {
+    "id": 4,
+    "name": "PM Awas Yojana — Urban",
+    "icon": "🏠",
+    "sector": "Housing",
+    "badge": "badge-housing",
+    "desc": "Credit Linked Subsidy Scheme for affordable housing. Provides interest subsidy up to ₹2.67 lakh on home loans for EWS/LIG/MIG categories.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 600000,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Interest subsidy up to ₹2.67 lakh",
+      "Loan tenure up to 20 years",
+      "Priority for women applicants",
+      "Applicable for new/existing homes"
+    ],
+    "documents": ["Aadhar Card", "Income Proof", "Land Documents", "Bank Statement (6 months)"],
+    "applyLink": "https://pmaymis.gov.in",
+    "state": "All States",
+    "tags": ["housing", "home loan", "awas", "urban", "subsidy"]
+  },
+  {
+    "id": 5,
+    "name": "Beti Bachao Beti Padhao",
+    "icon": "👧",
+    "sector": "Women",
+    "badge": "badge-women",
+    "desc": "National initiative to address declining Child Sex Ratio and promote welfare and education of the girl child across India.",
+    "eligibility": {
+      "ageMin": 0,
+      "ageMax": 18,
+      "incomeMax": 9999999,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "Female",
+      "state": "All States"
+    },
+    "benefits": [
+      "Free education for girls up to college level",
+      "Scholarship support and incentives",
+      "Free health check-ups and nutrition",
+      "Awareness and counselling programmes"
+    ],
+    "documents": ["Birth Certificate (girl)", "Aadhar Card (parents)", "Bank Account"],
+    "applyLink": "https://wcd.nic.in",
+    "state": "All States",
+    "tags": ["girl child", "women", "education", "beti", "gender"]
+  },
+  {
+    "id": 6,
+    "name": "PMEGP — Employment Generation",
+    "icon": "💼",
+    "sector": "Finance",
+    "badge": "badge-finance",
+    "desc": "Credit-linked subsidy programme for generating self-employment through micro enterprises. Supports first-time entrepreneurs in rural and urban areas.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["Self Employed", "Unemployed"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Up to ₹25 lakh for manufacturing sector",
+      "Up to ₹10 lakh for service sector",
+      "25% subsidy for general category",
+      "35% subsidy for SC/ST/Women/NER"
+    ],
+    "documents": ["Aadhar", "PAN Card", "Project Report", "Business Plan", "8th Pass Certificate"],
+    "applyLink": "https://kviconline.gov.in",
+    "state": "All States",
+    "tags": ["employment", "business", "loan", "entrepreneur", "self employed"]
+  },
+  {
+    "id": 7,
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "icon": "🌱",
+    "sector": "Agriculture",
+    "badge": "badge-agri",
+    "desc": "Comprehensive crop insurance scheme providing financial support to farmers suffering crop loss or damage due to unforeseen events like natural calamities.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["Farmer"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Kharif crops: only 2% premium",
+      "Rabi crops: only 1.5% premium",
+      "Commercial/Horticulture crops: 5%",
+      "Full sum insured for crop loss"
+    ],
+    "documents": ["Aadhar", "Land Records", "Bank Account Passbook", "Sowing Certificate"],
+    "applyLink": "https://pmfby.gov.in",
+    "state": "All States",
+    "tags": ["crop insurance", "farmer", "fasal bima", "agriculture protection"]
+  },
+  {
+    "id": 8,
+    "name": "Skill India — PMKVY",
+    "icon": "🛠️",
+    "sector": "Skill",
+    "badge": "badge-skill",
+    "desc": "Flagship scheme enabling youth to take up industry-relevant skill training. Provides free certification and placement assistance.",
+    "eligibility": {
+      "ageMin": 15,
+      "ageMax": 35,
+      "incomeMax": 9999999,
+      "occupation": ["Unemployed", "Student", "Daily Wage Worker"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Free short-term skill training courses",
+      "Recognition of Prior Learning (RPL)",
+      "Monetary reward on certification",
+      "Job placement assistance and support"
+    ],
+    "documents": ["Aadhar Card", "10th Marksheet", "Passport Photo", "Bank Account"],
+    "applyLink": "https://pmkvyofficial.org",
+    "state": "All States",
+    "tags": ["skill", "training", "youth", "employment", "vocational"]
+  },
+  {
+    "id": 9,
+    "name": "National Scholarship Portal",
+    "icon": "📚",
+    "sector": "Education",
+    "badge": "badge-edu",
+    "desc": "Single-window portal for students to apply for all central government scholarships — both merit and means based. Includes pre and post-matric support.",
+    "eligibility": {
+      "ageMin": 6,
+      "ageMax": 25,
+      "incomeMax": 450000,
+      "occupation": ["Student"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Pre-matric and post-matric scholarships",
+      "SC/ST/OBC category specific scholarships",
+      "Merit-cum-means based scholarships",
+      "Direct bank transfer — no delay"
+    ],
+    "documents": ["Aadhar Card", "Income Certificate", "Caste Certificate", "Latest Marksheet"],
+    "applyLink": "https://scholarships.gov.in",
+    "state": "All States",
+    "tags": ["scholarship", "student", "education", "pre-matric", "post-matric"]
+  },
+  {
+    "id": 10,
+    "name": "Sukanya Samriddhi Yojana",
+    "icon": "💝",
+    "sector": "Women",
+    "badge": "badge-women",
+    "desc": "Small savings scheme for girl child offering the highest interest rate (8.2%) among small saving schemes with full tax exemption.",
+    "eligibility": {
+      "ageMin": 0,
+      "ageMax": 10,
+      "incomeMax": 9999999,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "Female",
+      "state": "All States"
+    },
+    "benefits": [
+      "8.2% interest rate (highest in category)",
+      "Fully tax exempt on maturity",
+      "Deposit ₹250 to ₹1.5 lakh per year",
+      "Partial withdrawal allowed for education at 18"
+    ],
+    "documents": ["Birth Certificate (girl)", "Aadhar (parents)", "Bank Account", "Address Proof"],
+    "applyLink": "https://nsiindia.gov.in",
+    "state": "All States",
+    "tags": ["girl child", "savings", "investment", "sukanya", "women"]
+  },
+  {
+    "id": 11,
+    "name": "Atal Pension Yojana",
+    "icon": "🧓",
+    "sector": "Finance",
+    "badge": "badge-finance",
+    "desc": "Government-backed pension scheme for unorganised sector workers guaranteeing a fixed monthly pension of ₹1,000 to ₹5,000 after age 60.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 40,
+      "incomeMax": 9999999,
+      "occupation": ["Daily Wage Worker", "Self Employed", "Farmer"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹1,000 to ₹5,000 fixed monthly pension",
+      "Government co-contribution for eligible subscribers",
+      "Tax benefit under Section 80CCD",
+      "Spouse gets pension on subscriber's death"
+    ],
+    "documents": ["Aadhar Card", "Savings Bank Account", "Mobile Number"],
+    "applyLink": "https://npscra.nsdl.co.in",
+    "state": "All States",
+    "tags": ["pension", "retirement", "unorganised", "atal", "senior citizen"]
+  },
+  {
+    "id": 12,
+    "name": "YSR Rythu Bharosa",
+    "icon": "🌿",
+    "sector": "Agriculture",
+    "badge": "badge-agri",
+    "desc": "Andhra Pradesh state scheme providing ₹13,500 per year to farmer families as investment support. Includes tenant farmers.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 500000,
+      "occupation": ["Farmer"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "Andhra Pradesh"
+    },
+    "benefits": [
+      "₹13,500 per year per family",
+      "₹2,500 from Centre + ₹11,000 from AP state",
+      "Direct DBT to bank accounts",
+      "Covers registered tenant farmers too"
+    ],
+    "documents": ["Aadhar Card", "Pattadar Passbook", "Ration Card", "Bank Account Passbook"],
+    "applyLink": "https://ysrrythubharosa.ap.gov.in",
+    "state": "Andhra Pradesh",
+    "tags": ["andhra", "farmer", "rythu bharosa", "agriculture", "AP scheme"]
+  },
+  {
+    "id": 13,
+    "name": "Telangana Rythu Bandhu",
+    "icon": "🚜",
+    "sector": "Agriculture",
+    "badge": "badge-agri",
+    "desc": "Telangana's investment support scheme providing ₹10,000 per acre per season to all land-owning farmers. Covers both Kharif and Rabi.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["Farmer"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "Telangana"
+    },
+    "benefits": [
+      "₹10,000 per acre per crop season",
+      "Covers both Kharif and Rabi seasons",
+      "No repayment required (not a loan)",
+      "All land-holding farmers eligible"
+    ],
+    "documents": ["Pattadar Passbook", "Aadhar Card", "Bank Account", "Land Records (Pahani)"],
+    "applyLink": "https://rythubandhu.telangana.gov.in",
+    "state": "Telangana",
+    "tags": ["telangana", "farmer", "rythu bandhu", "agriculture", "TS scheme"]
+  },
+  {
+    "id": 14,
+    "name": "PM Mudra Yojana",
+    "icon": "🏦",
+    "sector": "Finance",
+    "badge": "badge-finance",
+    "desc": "Collateral-free loans from ₹50,000 up to ₹10 lakh for non-corporate small business units through Micro Units Development Refinance Agency.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["Self Employed", "Daily Wage Worker"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Shishu: up to ₹50,000 for startups",
+      "Kishor: ₹50,001 to ₹5 Lakh",
+      "Tarun: ₹5 Lakh to ₹10 Lakh",
+      "No collateral or guarantor required"
+    ],
+    "documents": ["Aadhar Card", "PAN Card", "Business Proof", "6-month Bank Statement", "2 Passport Photos"],
+    "applyLink": "https://mudra.org.in",
+    "state": "All States",
+    "tags": ["loan", "business", "mudra", "self employed", "micro enterprise"]
+  },
+  {
+    "id": 15,
+    "name": "PM Jan Dhan Yojana",
+    "icon": "💳",
+    "sector": "Finance",
+    "badge": "badge-finance",
+    "desc": "National financial inclusion mission ensuring universal access to banking, remittance, credit, insurance and pension services.",
+    "eligibility": {
+      "ageMin": 10,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Zero balance savings account",
+      "₹2 lakh accident insurance (RuPay card)",
+      "₹30,000 life insurance cover",
+      "Overdraft facility up to ₹10,000"
+    ],
+    "documents": ["Aadhar Card", "Passport Photo", "Address Proof"],
+    "applyLink": "https://pmjdy.gov.in",
+    "state": "All States",
+    "tags": ["bank account", "financial inclusion", "jan dhan", "insurance", "banking"]
+  },
+  {
+    "id": 16,
+    "name": "Janani Suraksha Yojana",
+    "icon": "🤱",
+    "sector": "Health",
+    "badge": "badge-health",
+    "desc": "Safe motherhood scheme promoting institutional delivery among poor pregnant women with conditional cash transfers on hospital delivery.",
+    "eligibility": {
+      "ageMin": 19,
+      "ageMax": 45,
+      "incomeMax": 200000,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "Female",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹1,400 cash for urban beneficiaries on delivery",
+      "₹1,400 for rural beneficiaries",
+      "Free delivery at government hospitals",
+      "Free antenatal care and check-ups"
+    ],
+    "documents": ["Aadhar Card", "BPL/Ration Card", "MCH Card", "Bank Account"],
+    "applyLink": "https://nhm.gov.in",
+    "state": "All States",
+    "tags": ["maternal health", "women", "pregnancy", "delivery", "janani"]
+  },
+  {
+    "id": 17,
+    "name": "Ujjwala Yojana 2.0",
+    "icon": "🔥",
+    "sector": "Health",
+    "badge": "badge-health",
+    "desc": "Free LPG connections with first refill and cooking stove to BPL households, migrant workers and underprivileged women.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 200000,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "Female",
+      "state": "All States"
+    },
+    "benefits": [
+      "Free LPG gas connection",
+      "First refill completely free",
+      "Cooking stove provided free",
+      "EMI option available for subsequent refills"
+    ],
+    "documents": ["Aadhar Card", "BPL/Ration Card", "Bank Account Passbook", "Address Proof"],
+    "applyLink": "https://pmuy.gov.in",
+    "state": "All States",
+    "tags": ["LPG", "gas", "ujjwala", "BPL", "women", "cooking"]
+  },
+  {
+    "id": 18,
+    "name": "eShram — Unorganised Workers Portal",
+    "icon": "👷",
+    "sector": "Skill",
+    "badge": "badge-skill",
+    "desc": "National database and social security platform for unorganised workers with accidental insurance cover and priority access to welfare schemes.",
+    "eligibility": {
+      "ageMin": 16,
+      "ageMax": 59,
+      "incomeMax": 250000,
+      "occupation": ["Daily Wage Worker", "Farmer", "Self Employed"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹2 lakh accidental death/disability insurance",
+      "eShram card with Unique Worker ID (UWID)",
+      "Priority access to future welfare schemes",
+      "Portal for all unorganised sector benefits"
+    ],
+    "documents": ["Aadhar Card", "Active Mobile Number linked to Aadhar", "Bank Account"],
+    "applyLink": "https://eshram.gov.in",
+    "state": "All States",
+    "tags": ["worker", "unorganised", "labour", "insurance", "eshram"]
+  },
+  {
+    "id": 19,
+    "name": "PM SVANidhi — Street Vendor Loan",
+    "icon": "🛒",
+    "sector": "Finance",
+    "badge": "badge-finance",
+    "desc": "Working capital micro-loans for street vendors with progressive credit enhancement and interest subsidy to rebuild livelihoods.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 200000,
+      "occupation": ["Self Employed", "Daily Wage Worker"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "₹10,000 initial collateral-free working capital loan",
+      "Enhanced credit up to ₹50,000 on repayment",
+      "7% per annum interest subsidy",
+      "₹1,200/year incentive for digital payments"
+    ],
+    "documents": ["Aadhar Card", "Letter of Recommendation", "Vendor Identity Card", "Bank Account"],
+    "applyLink": "https://pmsvanidhi.mohua.gov.in",
+    "state": "All States",
+    "tags": ["street vendor", "loan", "micro credit", "svanidhi", "small business"]
+  },
+  {
+    "id": 20,
+    "name": "Karnataka Rajiv Gandhi Housing",
+    "icon": "🏡",
+    "sector": "Housing",
+    "badge": "badge-housing",
+    "desc": "Karnataka state scheme (Ashraya) providing housing assistance to BPL, SC/ST families in rural and urban Karnataka.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 150000,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "Karnataka"
+    },
+    "benefits": [
+      "₹1.5 lakh construction grant for BPL",
+      "Additional grant for SC/ST beneficiaries",
+      "Land pattas provided along with house",
+      "Technical assistance and supervision"
+    ],
+    "documents": ["BPL Card", "Aadhar Card", "Land Document / Site", "Ration Card"],
+    "applyLink": "https://ashraya.karnataka.gov.in",
+    "state": "Karnataka",
+    "tags": ["housing", "Karnataka", "BPL", "ashraya", "rural housing"]
+  },
+  {
+    "id": 21,
+    "name": "Tamil Nadu Chief Minister's Breakfast Scheme",
+    "icon": "🍱",
+    "sector": "Education",
+    "badge": "badge-edu",
+    "desc": "Free nutritious breakfast for government primary school students in Tamil Nadu to improve attendance and nutritional outcomes.",
+    "eligibility": {
+      "ageMin": 5,
+      "ageMax": 14,
+      "incomeMax": 9999999,
+      "occupation": ["Student"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "Tamil Nadu"
+    },
+    "benefits": [
+      "Free nutritious breakfast every school day",
+      "Improved school attendance",
+      "Better nutritional health for children",
+      "Covers government primary schools"
+    ],
+    "documents": ["School Enrollment Certificate", "Aadhar Card"],
+    "applyLink": "https://tnschools.gov.in",
+    "state": "Tamil Nadu",
+    "tags": ["Tamil Nadu", "school", "nutrition", "breakfast", "children"]
+  },
+  {
+    "id": 22,
+    "name": "Maharashtra Mahatma Jyotirao Phule Shetkari Loan Waiver",
+    "icon": "🌻",
+    "sector": "Agriculture",
+    "badge": "badge-agri",
+    "desc": "Maharashtra scheme for waiving agricultural crop loans up to ₹2 lakh for distressed farmers facing financial hardship.",
+    "eligibility": {
+      "ageMin": 18,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["Farmer"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "Maharashtra"
+    },
+    "benefits": [
+      "Crop loan waiver up to ₹2 lakh",
+      "Relief for distressed farmers",
+      "Covers short-term crop loans",
+      "Rehabilitation and fresh credit access"
+    ],
+    "documents": ["Aadhar Card", "Land Records", "Loan Certificate from Bank", "7/12 Extract"],
+    "applyLink": "https://mahadbte.net.in",
+    "state": "Maharashtra",
+    "tags": ["Maharashtra", "loan waiver", "farmer", "agriculture", "debt relief"]
+  },
+  {
+    "id": 23,
+    "name": "Rajasthan Palanhar Yojana",
+    "icon": "👨‍👧",
+    "sector": "Women",
+    "badge": "badge-women",
+    "desc": "Rajasthan scheme providing financial support for raising orphaned or destitute children outside institutional settings through appointed caretakers.",
+    "eligibility": {
+      "ageMin": 0,
+      "ageMax": 18,
+      "incomeMax": 120000,
+      "occupation": ["All"],
+      "category": ["SC", "ST", "OBC"],
+      "gender": "All",
+      "state": "Rajasthan"
+    },
+    "benefits": [
+      "₹500/month for children under 5",
+      "₹1,000/month for children 5-18 years",
+      "₹2,000/year for clothing and stationery",
+      "Free education at Anganwadi and school"
+    ],
+    "documents": ["Birth Certificate", "Aadhar (guardian)", "Income Certificate", "Caste Certificate"],
+    "applyLink": "https://sje.rajasthan.gov.in",
+    "state": "Rajasthan",
+    "tags": ["Rajasthan", "child welfare", "orphan", "palanhar", "SC ST"]
+  },
+  {
+    "id": 24,
+    "name": "Swayam — Free Online Education Portal",
+    "icon": "💻",
+    "sector": "Education",
+    "badge": "badge-edu",
+    "desc": "National online education platform offering 1,900+ free certified courses from IITs, IIMs and top universities for students and professionals.",
+    "eligibility": {
+      "ageMin": 15,
+      "ageMax": 60,
+      "incomeMax": 9999999,
+      "occupation": ["Student", "Government Employee", "Private Employee", "Unemployed"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "1,900+ free online courses",
+      "Courses from IITs, IIMs, IGNOU",
+      "University credit transfer possible",
+      "Certificate on course completion"
+    ],
+    "documents": ["Email ID / Mobile Number", "Aadhar Card for certification"],
+    "applyLink": "https://swayam.gov.in",
+    "state": "All States",
+    "tags": ["online education", "free courses", "SWAYAM", "IIT", "certificate"]
+  },
+  {
+    "id": 25,
+    "name": "Pradhan Mantri Vaya Vandana Yojana",
+    "icon": "👴",
+    "sector": "Finance",
+    "badge": "badge-finance",
+    "desc": "Pension scheme for senior citizens (60+) providing assured return of 7.4% per annum. Managed by LIC of India with government guarantee.",
+    "eligibility": {
+      "ageMin": 60,
+      "ageMax": 99,
+      "incomeMax": 9999999,
+      "occupation": ["All"],
+      "category": ["All"],
+      "gender": "All",
+      "state": "All States"
+    },
+    "benefits": [
+      "Assured 7.4% return per annum",
+      "Monthly/quarterly/annual pension options",
+      "Investment up to ₹15 lakh",
+      "Loan facility after 3 years"
+    ],
+    "documents": ["Aadhar Card", "PAN Card", "Bank Account", "Age Proof"],
+    "applyLink": "https://licindia.in",
+    "state": "All States",
+    "tags": ["senior citizen", "pension", "LIC", "retirement", "investment"]
+  }
+]
